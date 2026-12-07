@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+    /* Keluarga Huruf Utama (Brand Guidelines Hal. 15) */
+    --font-sans: "Poppins", system-ui, Arial, sans-serif;
+
+    /* Palet Warna Resmi Wadi Wisata (Brand Guidelines Hal. 12-13) */
+    --color-wadi-hijau: #018140;
+    /* Primary: Hijau Nabawi */
+    --color-wadi-hijau-hover: #016934;
+    /* Hover tombol utama */
+    --color-wadi-biru: #00BAFF;
+    /* Secondary: Biru Langit */
+    --color-wadi-biru-hover: #00A3E0;
+    /* Hover tombol sekunder */
+    --color-wadi-embun: #D2F3FF;
+    /* Surface / Accent: Biru Embun */
+    --color-wadi-malam: #07324A;
+    /* Footer: Biru Malam */
+    --color-wadi-tinta: #0F2B3A;
+    /* Teks isi utama: Tinta */
+    --color-wadi-tegas: #0079AD;
+    /* Tautan & label: Biru Tegas */
+}
+
+@layer base {
+    body {
+        font-family: var(--font-sans);
+        color: var(--color-wadi-tinta);
+        background-color: #ffffff;
+    }
+}
