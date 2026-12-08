@@ -163,7 +163,7 @@ const MISI_LIST = [
 const CERITA_JAMAAH = [
   {
     nama: 'Ibu Sulis',
-    keterangan: 'Program Umroh 12 Hari Ramah Usia',
+    keterangan: 'Program Umroh 12 Hari Dahab',
     ulasan:
       'Sangat cocok untuk Saya. Bimbingan, persiapan, dan pelaksanaan selalu didampingi dengan teliti. Perjalanan sangat nyaman serta mendapatkan penginapan & makanan yang memuaskan. ',
   },
@@ -175,9 +175,9 @@ const CERITA_JAMAAH = [
   },
   {
     nama: 'Ibu Euis',
-    keterangan: 'Program Umroh 12 Hari Keluarga',
+    keterangan: 'Program Umroh 12 Hari Platinum',
     ulasan:
-      'Hotel bintang 5 dan tidak terlalu jauh. Dengan Tim Wadi Wisata sangat puas. Terutama dengan bibingannya, dijelaskan dengan sangat detail. Membuat saya sangat nyaman dan puas. Terima Kasih Wadi Wisata.',
+      'Hotel bintang 5 dan tidak terlalu jauh. Dengan Tim Wadi Wisata sangat puas. Terutama dengan bimbingannya, dijelaskan dengan sangat detail. Membuat saya sangat nyaman dan puas. Terima Kasih Wadi Wisata.',
   },
 ];
 
