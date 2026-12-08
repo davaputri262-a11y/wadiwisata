@@ -581,7 +581,7 @@ export default function App() {
                           <span className="block text-xs text-[#0079AD] font-medium">
                             Jadwal Keberangkatan
                           </span>
-                          <span className="font-medium">{formatTanggal(paket.jadwal_berangkat)}</span>
+                          <span className="font-medium">{paket.jadwal_berangkat}</span>
                         </li>
                         <li>
                           <span className="block text-xs text-[#0079AD] font-medium">
